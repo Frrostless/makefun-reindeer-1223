@@ -2,15 +2,16 @@
 """Santa's Backup Reindeer: The One-Line Naming Contest — entry
 program.
 
-Version 3, theatre-understudy cluster: he has memorized all nine
-parts including Rudolph's, and the spare red nose he brings is
-the label beat.
+Version 4, champion, planning-failure cluster: Deadline is who
+Santa calls when eight reindeer, one glowing nose, and 364 days
+of planning somehow are not enough — three load-bearing numbers
+stack the escalation in one breath.
 """
 
 LINE = (
-    "Meet Understudy: he has memorized all nine reindeer parts, "
-    "including Rudolph's, and brings his own red nose just in "
-    "case."
+    "Meet Deadline: the backup reindeer Santa calls only when "
+    "eight reindeer, one glowing nose, and 364 days of planning "
+    "somehow aren't enough."
 )
 
 
