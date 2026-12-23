@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""Meet Airbag: the backup reindeer who trains 364 nights a year for the one crash Santa swears will never happen.
+"""Meet Spare: the backup reindeer who has rehearsed the full route 364 nights for the one Christmas Eve Santa insists will go perfectly.
 
-Santa's Backup Reindeer: The One-Line Naming Contest — entry program.
+Santa's Backup Reindeer: The One-Line Naming Contest — entry
+program.
 
-Version 5, champion, emergency-only cluster: Airbag is a name
-that is its own mechanism — it only matters in the instant
-everything goes wrong, and is dead weight until then. The two
-numbers carry the joke: 364 nights of training against a
-single crash Santa insists will never happen, so the backup's
-whole career is preparation for an event his boss denies.
+Version 6, champion, rehearsal cluster: the name Spare is the
+mechanism — a whole career spent rehearsing the full route for
+364 nights against the single Christmas Eve his boss insists
+will go perfectly, so his entire job is preparation for an
+event Santa denies can happen. The two numbers carry the joke.
+One sentence, within the 160-character cap.
 """
 
 LINE = (
-    "Meet Airbag: the backup reindeer who trains 364 nights a "
-    "year for the one crash Santa swears will never happen."
+    "Meet Spare: the backup reindeer who has rehearsed the full "
+    "route 364 nights for the one Christmas Eve Santa insists "
+    "will go perfectly."
 )
 
 
