@@ -2,15 +2,15 @@
 """Santa's Backup Reindeer: The One-Line Naming Contest — entry
 program.
 
-Version 2, labor cluster: Overtime negotiated before agreeing —
-double carrots and two January days off are the load-bearing
-terms Santa had to approve.
+Version 3, theatre-understudy cluster: he has memorized all nine
+parts including Rudolph's, and the spare red nose he brings is
+the label beat.
 """
 
 LINE = (
-    "Meet Overtime: the backup reindeer who agreed to cover "
-    "Christmas Eve only after Santa approved double carrots and "
-    "two days off in January."
+    "Meet Understudy: he has memorized all nine reindeer parts, "
+    "including Rudolph's, and brings his own red nose just in "
+    "case."
 )
 
 
